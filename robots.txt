@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pyramidproviderstare.github.io/monster-hunter-wilds-stutter-fix/sitemap.xml
